@@ -1,0 +1,87 @@
+{
+  "$schema": "seo-pending-tracker",
+  "description": "Resumable tracker of pending SEO/AEO work for this repo, filled from the daily Google Search Console, Bing Webmaster Tools and Yandex Webmaster audit. The first sub-task with status 'pending' or 'in_progress' is the next thing to work on.",
+  "module": "seo-pending",
+  "repo": "aoneahsan/linux-cleanup",
+  "createdAt": "2026-11-30",
+  "lastUpdated": "2026-11-30",
+  "priority": "urgent",
+  "sourceIssues": [
+    "aoneahsan/linux-cleanup#1"
+  ],
+  "masterTracker": "aoneahsan/projects-finalization-record#1",
+  "userDecisions": {
+    "scope": "Production pages only. Owner wants every end-user page crawlable, in the sitemap and indexed, with JSON-LD and llms.txt kept current.",
+    "aiCrawlers": "Keep GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended and Bingbot allowed in robots.txt."
+  },
+  "knownRisks": [
+    "Some items may already be fixed by a deploy after the report date: check the live page first, and if it is fixed just mark the sub-task complete with the evidence."
+  ],
+  "phases": [
+    {
+      "id": "phase01",
+      "title": "Tasks (aoneahsan/linux-cleanup#1)",
+      "status": "pending",
+      "subTasks": [
+        {
+          "id": "phase01.1",
+          "title": "npm metadata (quick win): `homepage` in package.json is `https://github.com/aoneahsan/linux-cleanup#readme`. Change it to `https://linux-cleanup.aoneahsan.com` so the npm page links to the product site, like the other packages do. Republish.",
+          "status": "pending",
+          "note": "Source: aoneahsan/linux-cleanup#1, reported 2026-11-28.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase01.2",
+          "title": "AUR: publish `linux-cleanup` (npm-based) and `linux-cleanup-desktop-bin` (from the .deb/AppImage) PKGBUILDs.",
+          "status": "pending",
+          "note": "Source: aoneahsan/linux-cleanup#1, reported 2026-11-28.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase01.3",
+          "title": "Snapcraft: snap for the CLI (classic confinement is needed for cache paths; request it, or use strict with explicit plugs) and/or the desktop app.",
+          "status": "pending",
+          "note": "Source: aoneahsan/linux-cleanup#1, reported 2026-11-28.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase01.4",
+          "title": "Flathub: submit the desktop app (`com.aoneahsan.LinuxCleanup`), with an AppStream metainfo file including screenshots and the homepage URL.",
+          "status": "pending",
+          "note": "Source: aoneahsan/linux-cleanup#1, reported 2026-11-28.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase01.5",
+          "title": "AppImageHub: add the AppImage to AppImage/appimage.github.io (PR with a .desktop + yml).",
+          "status": "pending",
+          "note": "Source: aoneahsan/linux-cleanup#1, reported 2026-11-28.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase01.6",
+          "title": "Launchpad PPA or packagecloud for apt users (optional).",
+          "status": "pending",
+          "note": "Source: aoneahsan/linux-cleanup#1, reported 2026-11-28.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase01.7",
+          "title": "Install lines on README, linux-cleanup.aoneahsan.com/download and docs.",
+          "status": "pending",
+          "note": "Source: aoneahsan/linux-cleanup#1, reported 2026-11-28.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase01.8",
+          "title": "GitHub repo: website field = https://linux-cleanup.aoneahsan.com, topics (`linux`, `cleanup`, `disk-space`, `cli`, `ubuntu`, `arch`, `dry-run`).",
+          "status": "pending",
+          "note": "Source: aoneahsan/linux-cleanup#1, reported 2026-11-28.",
+          "awaitingUser": false
+        }
+      ]
+    }
+  ],
+  "runHistory": [],
+  "resumeInstructions": "1) git pull. 2) Find the first pending sub-task here. 3) Check the live URL; fix it if still broken. 4) Run the project's typecheck/lint/build, deploy, and re-check the live HTML (view-source, not the rendered DOM). 5) Mark the sub-task complete with a one-line note of what changed, tick the matching checkbox in the source issue and comment there with the evidence. 6) When every sub-task is complete, close the source issue(s). One commit per session."
+}
