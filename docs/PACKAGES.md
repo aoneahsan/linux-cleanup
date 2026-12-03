@@ -2,7 +2,7 @@
 
 The dependency and manifest record for this package. Keep it accurate on every add, removal, or upgrade.
 
-**Last Updated:** 2026-11-16
+**Last Updated:** 2026-12-03
 
 ---
 
@@ -13,11 +13,15 @@ emits a second manifest — verified with
 `find . -name package.json -not -path './node_modules/*' -not -path './.git/*'`, which returns exactly one
 path. Publishing can therefore only ever happen from the repository root.
 
-## Node toolchain (2026-11-16)
+## Node toolchain (2026-12-03)
 
-Development runs on Node 26.13.1 LTS: `.nvmrc` at the repository root. The published package's `engines.node`
+Development runs on Node 26.14.0 LTS: `.nvmrc` at the repository root. The published package's `engines.node`
 stays `>=14` — it is the install promise to users, not the development pin, and raising it is a major version
 bump (see Manifest decisions).
+
+The 2026-12-03 currency pass found no npm dependencies to upgrade. Node 26.14.0 is the latest LTS from the
+official Node.js release page. The unchanged `>=14` consumer floor still needs the separate cross-surface
+verification tracked as ISSUE-011; this toolchain refresh does not claim to resolve it.
 
 ## Dependencies
 
@@ -60,7 +64,7 @@ when absent. `linux-cleanup --self-test` reports which are missing.
 
 ## Published contents
 
-`npm pack` emits 24 files — ~55 kB packed, ~174 kB unpacked: `bin/`, `lib/`, `modules/`, `cleanup.sh`,
+`npm pack --dry-run` emits 32 files — 85,697 bytes packed: `bin/`, `lib/`, `modules/`, `cleanup.sh`,
 `README.md`, `LICENSE`, `CHANGELOG.md`, `VERSION`, `package.json`.
 
 `docs/` is deliberately **not** shipped. It is ~32 pages, the README links every page by absolute URL, and
@@ -75,7 +79,7 @@ internal file, no `!**/CLAUDE.md` negation is required — re-verify this if a n
 
 ```bash
 find . -name package.json -not -path './node_modules/*' -not -path './.git/*'   # exactly one
-npm pack --dry-run                                                              # 24 files
+npm pack --dry-run                                                              # 32 files
 tar -tzf linux-cleanup-*.tgz | grep -iE 'CLAUDE|AGENTS|\.env|secret|\.pem'      # must be empty
 bash cleanup.sh --self-test                                                     # Linux only
 ```

@@ -1,6 +1,6 @@
 # linux-cleanup — project guide
 
-**Last Updated:** 2026-11-27
+**Last Updated:** 2026-12-03
 
 | Context | Value |
 |---|---|
@@ -11,7 +11,7 @@
 | Method | Due review: compact guidance kept, stale release and language facts corrected, AGENTS mirror differs only in its H1 |
 | Fleet record | /home/ahsan/Documents/01-code/docs/tracking/project-context-budget-tracker.json |
 
-<!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
+<!-- fleet:node-26-14-0 v1 --> Node 26.14.0 LTS (.nvmrc), no npm dependencies — 2026-12-03
 
 **Status:** production (reopened by the owner 2026-11-10, rebuilt as 2.0.0). Category: desktop app + CLI —
 this repo is the CLI; the desktop app, website and docs follow. Plan and open work: `../PENDING-TASKS.md`.
