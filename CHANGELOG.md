@@ -7,6 +7,13 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- The npm page's homepage link opens the product website,
+  <https://linux-cleanup.aoneahsan.com>, instead of the GitHub README.
+
 ## [2.1.1] — 2026-11-22
 
 ### Changed
