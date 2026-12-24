@@ -4,7 +4,7 @@
 
 <h1>linux-cleanup</h1>
 
-<p><strong>Safe, modular disk and cache cleanup for Linux — prune by default, allowlist-guarded.</strong></p>
+<p><strong>Disk and cache cleanup for Linux, one part at a time. It prunes what has sat idle and refuses any path off its allowlist.</strong></p>
 
 [![npm version](https://img.shields.io/npm/v/linux-cleanup.svg)](https://www.npmjs.com/package/linux-cleanup)
 [![downloads](https://img.shields.io/npm/dm/linux-cleanup.svg)](https://www.npmjs.com/package/linux-cleanup)
@@ -355,7 +355,7 @@ Full list: [CLI flags reference](https://github.com/aoneahsan/linux-cleanup/blob
 
 | Goal | Command |
 |---|---|
-| See what is reclaimable, risk-free | `linux-cleanup --scan` |
+| See what is reclaimable, read-only | `linux-cleanup --scan` |
 | Convince yourself before deleting | `linux-cleanup --self-test && linux-cleanup --list-targets` |
 | Reclaim the most space in one pass | `linux-cleanup --all-safe -y -d 30` |
 | Free space before re-imaging a machine | `linux-cleanup --all-safe -y --purge-all` |
@@ -473,7 +473,7 @@ More: [FAQ](https://github.com/aoneahsan/linux-cleanup/blob/main/docs/faq.md).
 <a id="changelog"></a>
 ## 🔄 Changelog&nbsp;[#](#changelog)
 
-Latest release: **`2.1.0`** — local JSON events for read-only scans and non-interactive all-safe runs, including dry-run previews and refusal events. 2.0.1 added the README's *Available on* table; 2.0.0 was the rebuild: a real `--dry-run`, update notices from a public release record and `--refresh-app`.
+The newest release is the version on the npm badge above. 2.1.0 added local JSON events for read-only scans and unattended all-safe runs; 2.0.0 was the rebuild, with a real `--dry-run`, update notices from a public release record and `--refresh-app`.
 Full history: [CHANGELOG.md](https://github.com/aoneahsan/linux-cleanup/blob/main/CHANGELOG.md).
 
 <a id="contributing"></a>

@@ -9,6 +9,16 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+## [2.1.3] — 2026-12-24
+
+### Changed
+
+- The README and the npm description no longer open with "Safe", and the scan example says "read-only" instead of
+  "risk-free": a scan changes nothing, but a real removal is permanent.
+- The README points at the version badge instead of naming a release that had gone out of date.
+
+No cleanup behaviour changed.
+
 ## [2.1.2] — 2026-12-24
 
 ### Changed
