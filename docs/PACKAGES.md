@@ -2,7 +2,7 @@
 
 The dependency and manifest record for this package. Keep it accurate on every add, removal, or upgrade.
 
-**Last Updated:** 2026-12-03
+**Last Updated:** 2026-12-25
 
 ---
 
@@ -20,8 +20,8 @@ stays `>=14` — it is the install promise to users, not the development pin, an
 bump (see Manifest decisions).
 
 The 2026-12-03 currency pass found no npm dependencies to upgrade. Node 26.14.0 is the latest LTS from the
-official Node.js release page. The unchanged `>=14` consumer floor still needs the separate cross-surface
-verification tracked as ISSUE-011; this toolchain refresh does not claim to resolve it.
+official Node.js release page. The unchanged `>=14` consumer floor was run and
+proven for 2.1.2 (Node 14 and 18), and every surface states the same floor: `docs/RESOLVED-ISSUES.md`, ISSUE-011.
 
 ## Dependencies
 
