@@ -1,12 +1,12 @@
 # linux-cleanup — project guide
 
-**Last Updated:** 2026-12-03
+**Last Updated:** 2026-12-25
 
 | Context | Value |
 |---|---|
-| Last optimized | 2026-11-27 |
-| Next routine optimization eligible | 2026-12-27 |
-| Guide bytes | 6,211 B |
+| Last optimized | 2026-12-25 |
+| Next routine optimization eligible | 2027-01-24 |
+| Guide bytes | 6,665 B |
 | Covered subtree | This repository; parent linux-cleanup-root measured separately |
 | Method | Due review: compact guidance kept, stale release and language facts corrected, AGENTS mirror differs only in its H1 |
 | Fleet record | /home/ahsan/Documents/01-code/docs/tracking/project-context-budget-tracker.json |
