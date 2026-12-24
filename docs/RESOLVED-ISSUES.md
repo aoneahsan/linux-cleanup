@@ -2,7 +2,7 @@
 
 Fixed entries moved from `REPORTED-ISSUES.md`, original bodies intact, each with its resolution date and fixing version.
 
-**Last Updated:** 2026-11-10
+**Last Updated:** 2026-12-24
 
 ---
 
@@ -179,3 +179,51 @@ honours `LOG_DIR` (`~/.linux-cleanup/logs` under npx).
 **Affected:** at least 2.0.0 · **Found while working on:** the full project completion safety review, 2026-11-10.
 
 **Verification:** With `ASSUME_YES=1`, an isolated non-interactive helper check still required input for `partials` and `system`, while `allsafe` auto-confirmed. In a disposable home fixture, a partial file survived `--partials` with no confirmation and was removed only after an explicit `y`. A separate fixture showed protected `Desktop` and `Documents` roots omitted while `Downloads` remained. No real home or workspace cleanup was run.
+
+---
+
+### ISSUE-009 — The compare hub overstates which runs write a JSON report
+
+**Resolved:** 2026-12-24 · fixed on the website and manual, live 2026-12-24 (website 1.2.3, docs 1.2.3): the CleanMate line now says a local log of every real run; only the walkthrough writes a JSON record.
+
+**Reported:** 2026-11-27 from the product PDF series (point-of-view batches 2–11) · **Affects:** `docs/comparison-hub/competitors.json` (the CleanMate comparison line)
+
+**Symptom.** The CleanMate line says linux-cleanup writes a JSON report for every run; 2.1.1 writes one only from the walkthrough.
+
+**Suggested fix.** Reword the line to what 2.1.1 does (or add the report to the other modes and say so in the changelog).
+
+---
+
+### ISSUE-010 — The README on GitHub and npm still shows the old 1.x logo
+
+**Resolved:** 2026-12-24 · fixed in 2.1.2 (`7c28008`): the README carries the current logo, on GitHub and on npm.
+
+**Reported:** 2026-11-27 from the product PDF series · **Affects:** `README.md` (logo image)
+
+**Symptom.** The README's header image is the 1.x logo, not the current brand kit's mark, on GitHub and on the npm page.
+
+**Suggested fix.** Point the README at the kit's current lockup and publish it with the next patch release.
+
+---
+
+### ISSUE-011 — The website says Node.js 18 or newer; the package says 14
+
+**Resolved:** 2026-12-24 · fixed live 2026-12-24: the CLI was run on Node 14 and Node 18, and the website now says 14 or newer in ten languages, like `engines`, the README and the manual.
+
+**Reported:** 2026-11-27 from the product PDF series · **Affects:** `linux-cleanup-website` `src/locales/*/pages.json:26,264` ("Node.js 18 or newer"), this repo's `package.json:29` (`"node": ">=14"`), README and manual (14+)
+
+**Symptom.** The website tells people they need Node.js 18 or newer; `package.json` engines, the README and the manual say 14+.
+
+**Suggested fix.** Test the real floor (run the CLI on Node 14 and 18), then make `engines`, the README, the manual and the website say the same version.
+
+---
+
+### ISSUE-012 — The production record says 21 tables have row-level security; the code has 20
+
+**Resolved:** 2026-12-24 · fixed 2026-12-24: the production record now says 20 tables, matching the schema and the live catalog.
+
+**Reported:** 2026-11-27 from the product PDF series · **Affects:** `projects-finalization-record` `production/linux-cleanup.md` (Supabase row)
+
+**Symptom.** The record says 21 tables have row-level security; the schema in the code defines 20.
+
+**Suggested fix.** Count the tables from the schema (or the live catalog) and correct the record.
